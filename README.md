@@ -1,22 +1,18 @@
-
 <div align="center">
 
-# SEAN NATHANIEL M. O. 
+<img src="assets/engineers-terminal.svg" width="100%" alt="Animated engineering terminal introducing Sean, with ASCII lettering and a rotating mechanical schematic" />
+
+<br />
+
+# SEAN NATHANIEL M. O.
+
 ### MECHATRONICS ENGINEERING × DATA SCIENCE
 
 **Machines. Mathematics. Motion. The infinite pursuit of performance.**
 
-<img src="https://img.shields.io/badge/MECHATRONICS-101827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ROBOTICS-174B59?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PYTHON-245B69?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DATA%20SCIENCE-A52535?style=for-the-badge" />
-
-<br>
-
 *Curious by nature. Engineer by ambition.*
 
 </div>
-
 ---
 
 ## ⚡ The Person Behind the Code
@@ -30,6 +26,33 @@ I enjoy the challenge of understanding complex systems, finding patterns others 
 To me, engineering is about asking a simple question:
 
 **"It works. But how much better could it work?"**
+
+---
+
+## 🔭 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Project APEX](https://github.com/seanthengineer/project-apex)
+
+**Formula 1 Telemetry &amp; Performance Intelligence**
+
+Investigating driver performance using telemetry, vehicle dynamics, numerical analysis, and measurement-aware research.
+
+</td>
+<td width="50%" valign="top">
+
+### [The Intention Gap](https://github.com/seanthengineer/the-intention-gap)
+
+**Data Science &amp; Reproducible Research**
+
+Investigating Gen Z fertility intentions through statistical modeling, public datasets, and independently verified research.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -68,6 +91,47 @@ I'm developing my skills through continuous learning, technical experimentation,
 
 ---
 
+## 🧰 Engineering & Development Toolkit
+
+<p align="center"><sub>Technologies used across my engineering and research projects.</sub></p>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="43" height="43" alt="Python" title="Python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="43" height="43" alt="TypeScript" title="TypeScript" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="43" height="43" alt="JavaScript" title="JavaScript" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="43" height="43" alt="HTML5" title="HTML5" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="43" height="43" alt="CSS3" title="CSS3" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="43" height="43" alt="React" title="React" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/d3js/d3js-original.svg" width="43" height="43" alt="D3.js" title="D3.js" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="43" height="43" alt="FastAPI" title="FastAPI" />
+</p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="43" height="43" alt="Node.js" title="Node.js" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="43" height="43" alt="Streamlit" title="Streamlit" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="43" height="43" alt="NumPy" title="NumPy" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="43" height="43" alt="pandas" title="pandas" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="43" height="43" alt="scikit-learn" title="scikit-learn" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="43" height="43" alt="Matplotlib" title="Matplotlib" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="43" height="43" alt="Jupyter" title="Jupyter" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="43" height="43" alt="Git" title="Git" />
+</p>
+
+---
+
 ## 📖 A Different Kind of Curiosity
 
 Beyond engineering, I'm an avid reader with a particular fascination for history.
@@ -85,8 +149,16 @@ I'm interested in how people approach difficult problems, make decisions under p
 Whether it's an ancient battlefield or a modern Formula 1 pit wall, I find the relationship between **strategy, information, and execution** endlessly fascinating.
 
 ---
+## 📊 The GitHub Journey
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=seanthengineer&show_icons=true&hide_border=true&hide_rank=true&bg_color=090D13&title_color=EDF6FB&text_color=BBCBD6&icon_color=9EDDF2" width="49%" alt="GitHub contribution statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seanthengineer&layout=compact&langs_count=6&hide_border=true&bg_color=090D13&title_color=EDF6FB&text_color=BBCBD6" width="49%" alt="Programming languages represented in public repositories" />
+</div>
+
+---
+
 ### Always curious. Never finished learning.
 
 *Somewhere between the elegance of a well-designed machine and the satisfaction of making sense of complicated data, you'll probably find me.*
 
-</div>
