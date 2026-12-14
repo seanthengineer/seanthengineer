@@ -34,22 +34,14 @@ To me, engineering is about asking a simple question:
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### [Project APEX](https://github.com/seanthengineer/project-apex)
-
-**Formula 1 Telemetry &amp; Performance Intelligence**
-
-Investigating driver performance using telemetry, vehicle dynamics, numerical analysis, and measurement-aware research.
-
+<h3><a href="https://github.com/seanthengineer/project-apex">Project APEX</a></h3>
+<p><strong>Formula 1 Telemetry &amp; Performance Intelligence</strong></p>
+<p>Investigating driver performance using telemetry, vehicle dynamics, numerical analysis, and measurement-aware research.</p>
 </td>
 <td width="50%" valign="top">
-
-### [The Intention Gap](https://github.com/seanthengineer/the-intention-gap)
-
-**Data Science &amp; Reproducible Research**
-
-Investigating Gen Z fertility intentions through statistical modeling, public datasets, and independently verified research.
-
+<h3><a href="https://github.com/seanthengineer/the-intention-gap">The Intention Gap</a></h3>
+<p><strong>Data Science &amp; Reproducible Research</strong></p>
+<p>Investigating Gen Z fertility intentions through statistical modeling, public datasets, and independently verified research.</p>
 </td>
 </tr>
 </table>
