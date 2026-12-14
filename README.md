@@ -91,6 +91,10 @@ I've followed **Formula 1 since 2008**. The racing is exciting, but the engineer
 
 **Give me a telemetry trace, a performance graph, or a dataset full of anomalies, and I'll happily spend hours figuring out what the numbers are trying to tell me.**
 
+> “Ask a child to draw a car, and certainly he will draw it red.”
+>
+> *A saying attributed to Enzo Ferrari*
+
 I also love history and reading, particularly the lives of **Julius Caesar, Alexander the Great, and Napoleon Bonaparte**. Their decisions under pressure make me curious about the relationship between strategy, information, and execution.
 
 ---
