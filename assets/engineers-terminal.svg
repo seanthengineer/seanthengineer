@@ -2,12 +2,12 @@
 <title id="title">Sean Nathaniel: The Engineer's Terminal</title>
 <desc id="desc">Animated personal engineering introduction. ASCII SEAN lettering, mechatronics and data science readout, rotating mechanical schematic and animated circuit paths. Formula 1 enthusiast since 2008.</desc>
 <style>
-  .mono{font-family:Consolas,Monaco,"DejaVu Sans Mono",monospace}
-  .small{font-size:15px;letter-spacing:1.3px;fill:#90a4b6}
-  .read{font-size:20px;fill:#bbcbd6}
+  .mono{font-family:"IBM Plex Mono","JetBrains Mono",Consolas,Monaco,monospace}
+  .small{font-size:14px;letter-spacing:1.65px;fill:#90a4b6}
+  .read{font-size:19px;fill:#bbcbd6}
   .light{fill:#edf6fb}
   .cyan{fill:#9eddf2}
-  .ascii{font-size:22px;font-weight:700;letter-spacing:1px;fill:#edf6fb}
+  .ascii{font-size:22px;font-weight:700;letter-spacing:.65px;fill:#edf6fb}
   .reveal{animation:reveal 7.5s ease-in-out infinite}
   .fade{animation:fade 7.5s ease-in-out infinite}
   .gear{transform-origin:920px 240px;animation:rotate 24s linear infinite}
